@@ -1,0 +1,19 @@
+.section{
+    width: 100%;
+}
+
+.inner {
+    max-width: var(--max-width);
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+    margin: auto;
+    align-items: center;
+    justify-items: center;
+}
+
+@media (min-width: 450px) {
+    .inner {
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    }
+}

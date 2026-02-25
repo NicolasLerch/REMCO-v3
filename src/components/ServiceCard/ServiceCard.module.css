@@ -1,0 +1,22 @@
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-6);
+    max-width: 220px;
+}
+
+.icon{
+    width: 100%;
+    max-width: 100px;
+    margin: auto;
+}
+
+.title {
+    font-family: var(--font-chivo-mono);
+    font-size: clamp(1rem, 1.1vw, 1.8em);
+    color: var(--color-text-violet);
+    margin-top: var(--space-4);
+    text-align: center;
+}

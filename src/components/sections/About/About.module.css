@@ -1,0 +1,33 @@
+.section{
+    max-width: var(--max-width);
+    margin: auto;
+    padding: var(--space-8) var(--space-6);
+}
+
+.inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.logo {
+    width: 100%;
+    max-width: 600px;
+}
+
+.paragraph {
+    max-width: 800px;
+    text-align: center;
+    color: var(--color-text-violet);
+    font-family: var(--font-chivo-mono);
+    font-size: clamp(1rem, 1.1vw, 1.5em);
+    margin-top: var(--space-5);
+    width: 90%;
+}
+
+
+@media (min-width: 768px) {
+    .paragraph {
+        width: 70%;
+    }
+}
