@@ -3,6 +3,8 @@ import Hero from '../../sections/Hero/Hero';
 import About from '../../sections/About/About';
 import Services from '../../sections/Services/Services';
 import SplitContentSection from '../../sections/SplitContentSection/SplitContentSection';
+import ContactForm from '../../sections/ContactForm/ContactForm';
+import Footer from '../../sections/Footer/Footer';
 
 export default function Home () {
     return (
@@ -12,7 +14,8 @@ export default function Home () {
             <About />
             <Services />
             <SplitContentSection />
-            <Services />
+            <ContactForm />
+            <Footer />
         </div>
     )
 }

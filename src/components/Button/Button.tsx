@@ -12,7 +12,7 @@ interface buttonProps {
 export default function Button({
   children,
   href,
-  variant = "primary",
+  variant,
   size = "default",
   onClick,
   className = "",

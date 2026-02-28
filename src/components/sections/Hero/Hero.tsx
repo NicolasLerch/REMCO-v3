@@ -7,7 +7,7 @@ import background from '/images/hero-bg.png';
 export default function Hero () {
 
     return (
-        <section className={styles.section}>  
+        <section className={styles.section} id='home'>
         <img src={background} alt="Background" className={styles.background} />
             <div className={styles.inner}>
                 <h3 className={styles.title}>{heroTitle.content}</h3>

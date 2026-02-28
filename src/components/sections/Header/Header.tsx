@@ -37,11 +37,14 @@ export default function Header() {
     <header className={`${styles.header} ${scrolled ? styles.scrolled : ""}`}>
       <div className={styles.inner}>
         <div className={styles.logoContainer}>
-          <img src={scrolled ? logoScrolled : logo} alt="Logo" className={styles.logo} />
+          <a href="#home">
+            <img src={scrolled ? logoScrolled : logo} alt="Logo" className={styles.logo} />
+          </a>
+          
         </div>
         <div className={styles.navBar}>
           {labels.map((label) => (
-            <a href={label.href} key={label.text} className={styles.navLink}>
+            <a href={label.href} key={label.text} className={`${styles.navLink} ${scrolled ? styles.navLinkScrolled : ""}`}>
               {label.text}
             </a>
           ))}
